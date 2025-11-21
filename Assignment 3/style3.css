@@ -1,0 +1,76 @@
+body {
+    background: #CCC;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    margin: auto;
+    padding: 0;
+}
+h1,h2,h3,h4,h5,h6 {
+    font-weight: 400;
+}
+h1 { font-size: 36px;}
+h2 { font-size: 28px;}
+h3 { font-size: 24px;}
+h4 { font-size: 21px;}
+h5 { font-size: 20px;}
+h6 { font-size: 18px;}
+#wrapper {
+    background: #FFF;
+    width: 1500px;
+    margin: auto;
+    padding: 10px;
+}
+#header {
+    background: lightblue;
+    display: flex;
+    justify-content: center;
+    margin: 0 0 10px;
+    padding: 0;
+}
+#header p {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+#nav {
+    background: #333333;
+    margin: 0 0 20px;
+    display: flex;
+    justify-content: space-between;
+
+}
+#nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}  
+#nav ul li a {
+    display: block;
+    padding: 10px;
+    margin: 0 132px;
+}
+#nav ul li a:link,
+#nav ul li a:visited {
+    color: #FFFFFF;
+}
+#nav ul li a:hover {
+    background: rgb(56, 105, 121);
+}
+#nav ul li a:active {
+    background: #777777;
+    color: black;
+}
+#central {
+    display: flex;
+}
+#main {
+    flex-basis: 1480px;
+}
+#footer {
+    text-align: center;
+    background: #333333;
+    color: #CCCCCC;
+    padding: 1px;
+    margin: 20px 0 0;
+}
